@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Know Your Yield</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- ================= Landing Page ================= -->
+
+<section id="landing" class="page">
+
+<div class="overlay"></div>
+
+<div class="content">
+
+<h1>Know Your Yield</h1>
+
+<p>
+Predict your jasmine crop yield using soil nutrient values.
+</p>
+
+<button onclick="showInputPage()">
+Get Started
+</button>
+
+</div>
+
+</section>
+
+<!-- ================= Prediction Page ================= -->
+
+<section id="inputPage" class="page">
+
+<div class="card">
+
+<h2>Yield Prediction</h2>
+
+<p class="description">
+Predict the jasmine crop yield using soil nutrient values.
+Enter the Organic Carbon and Nitrogen values below and click Predict Yield.
+</p>
+
+<label>Organic Carbon (mg/g)</label>
+
+<input
+type="number"
+id="carbon"
+placeholder="Enter Organic Carbon">
+
+<label>Nitrogen (mg/kg)</label>
+
+<input
+type="number"
+id="nitrogen"
+placeholder="Enter Nitrogen">
+
+<button onclick="calculateYield()">
+Predict Yield
+</button>
+
+<p id="error"></p>
+
+<div id="result"></div>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
